@@ -17,3 +17,39 @@ img {
 }
 
 /* Add your styles below */
+
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: black;
+}
+
+header img {
+  width: 120px;
+  height: auto;
+  padding-left: 30px;
+}
+
+header p {
+  color: green;
+}
+
+nav > a:hover {
+  color: green;
+}
+
+nav a {
+  display: flex;
+  color: white;
+  text-decoration: none;
+  gap: 30px;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-grow: 1;
+  justify-content: center;
+}
